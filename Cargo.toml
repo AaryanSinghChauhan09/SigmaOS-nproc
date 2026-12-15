@@ -1,0 +1,24 @@
+[package]
+name = "sigmaos-nproc"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "SigmaOS nproc — print the number of processing units"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "sigmaos_nproc"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "nproc"
+path = "src/main.rs"
+
+[dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+pretty_assertions = "1.4"

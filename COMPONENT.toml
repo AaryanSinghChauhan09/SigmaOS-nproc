@@ -1,0 +1,22 @@
+[component]
+name = "SigmaOS-nproc"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "nproc(1)-compatible processing unit counter"
+upstream = []
+
+[contract]
+provides = ["nproc"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "integration tests; byte-identical vs GNU arch"
+next_milestone = "Maintained"
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
