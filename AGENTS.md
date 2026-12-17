@@ -27,3 +27,7 @@ cargo fmt --check
 
 - nproc(1)-compatible processing unit counter: affinity mask,
   sysconf, cgroup v2 CPU quota, and OpenMP env precedence.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-nproc-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
