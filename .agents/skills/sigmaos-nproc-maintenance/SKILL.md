@@ -1,6 +1,6 @@
 ---
 name: sigmaos-nproc-maintenance
-description: Maintain SigmaOS-nproc (sigmaos): nproc(1)-compatible processing unit counter
+description: "Maintain SigmaOS-nproc (sigmaos): nproc(1)-compatible processing unit counter"
 ---
 
 # SigmaOS-nproc Maintenance & Parity Skill
