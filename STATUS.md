@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  nproc
+- Provides:  `nproc`
 - Depends on:
 - Interconnect hook: `tools-sigmaos.sh`
 
